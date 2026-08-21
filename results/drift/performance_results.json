@@ -1,0 +1,6 @@
+{
+    "model_version": "1.0",
+    "shifted_accuracy": 0.6210421695300298,
+    "shifted_f1": 0.47962565802300644,
+    "shifted_roc_auc": 0.6889048175395643
+}
